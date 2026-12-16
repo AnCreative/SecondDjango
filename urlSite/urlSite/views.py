@@ -15,11 +15,6 @@ def mainPage(request):
     data = {"menu": MENU, "title": title}
     return render(request, "index.html",context=data)
 
-def works_page(request):
-    title = "Работы"
-    data = {"menu": MENU, "title": title, "images": IMAGES}
-    return render(request, "works.html",context=data)
-
 def about_page(request):
     title = "Зачем этот сайт"
     data = {"menu": MENU, "title": title}
