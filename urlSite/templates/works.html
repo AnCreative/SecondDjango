@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+<h1>{{title}}</h1>
+<div class="works-grid">
+    {% for img in images %}
+        <img src="{% static img %}" alt="Работа {{ forloop.counter }}">
+    {% endfor %}
+</div>
+{% endblock %}
